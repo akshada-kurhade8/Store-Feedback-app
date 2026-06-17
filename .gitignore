@@ -1,0 +1,82 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+jspm_packages/
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =====================
+# Logs
+# =====================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# =====================
+# Runtime data
+# =====================
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# =====================
+# Coverage reports
+# =====================
+coverage/
+*.lcov
+.nyc_output
+
+# =====================
+# Cache & build tools
+# =====================
+.cache
+.parcel-cache
+.npm
+.eslintcache
+
+# Framework builds
+build/
+dist/
+.next/
+.nuxt/
+vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# =====================
+# IDE files
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================
+# Misc
+# =====================
+*.tgz
+.node_repl_history
+.tern-port
